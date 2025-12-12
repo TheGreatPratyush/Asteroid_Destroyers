@@ -38,7 +38,8 @@ The game includes **multiple levels**, automatic **restart**, and a clean respon
 
 ---
 
-
+you can play the game live at : 
+ https://thegreatpratyush.github.io/Asteroid_Destroyers/
 
 ---
 
