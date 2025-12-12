@@ -46,8 +46,7 @@ You can play the live version here:
 
 ---
 
-## 👨‍💻 Author  
-Built with ❤️ by **Om Gupta**
+
 
 ---
 
