@@ -3,14 +3,6 @@ A fun and interactive word-scramble game built using **HTML, CSS, and JavaScript
 Players must guess the correct programming or web-development term from a scrambled hint.  
 The game includes **multiple levels**, automatic **restart**, and a clean responsive UI.
 
----
-
-## 🌐 Play the Game Online  
-You can play the live version here:  
-👉 **https://omg0014.github.io/coding-Scramble-Game/**
-
----
-
 
 ---
 
